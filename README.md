@@ -76,3 +76,5 @@ EDITH/
 ## Current Focus
 
 The current focus of the project is refining the hardware design and completing the custom PCB layout before beginning firmware development and hardware testing.
+<img width="1100" height="783" alt="Final_Schematic" src="https://github.com/user-attachments/assets/9f818f69-e0ce-488d-a0de-35542de4de32" />
+
